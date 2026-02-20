@@ -1,1 +1,1 @@
-{"schema_version":"1.0","purpose":"personaos_revocation_list","issued_at":"2026-02-20T05:52:53.261Z","count":1,"revoked":[{"snapshot_id":"cdba0765-af1c-4398-942d-47534124a976","persona_id":"persona_test_001","reason_code":"manual_test","revoked_at":"2026-02-20T03:10:28.340358+00:00"}]}
+{"schema_version":"1.0","purpose":"personaos_revocation_list","issued_at":"2026-02-20T05:53:03.459Z","count":1,"revoked":[{"snapshot_id":"cdba0765-af1c-4398-942d-47534124a976","persona_id":"persona_test_001","reason_code":"manual_test","revoked_at":"2026-02-20T03:10:28.340358+00:00"}]}
